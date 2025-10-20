@@ -1,0 +1,262 @@
+[
+  {
+    "Item Code": "ANCHO",
+    "Description": "Chile Ancho (1 lbs.)"
+  },
+  {
+    "Item Code": "ARB",
+    "Description": "Chile Arbol Tostado (1 lbs.)"
+  },
+  {
+    "Item Code": "ARBT",
+    "Description": "Chile Arbol (1 lbs.)"
+  },
+  {
+    "Item Code": "JAP",
+    "Description": "Chile Japones (1 lbs.)"
+  },
+  {
+    "Item Code": "CALI",
+    "Description": "Chile California (1 lbs.)"
+  },
+  {
+    "Item Code": "CASCA",
+    "Description": "Chile Cascabel (1 lbs.)"
+  },
+  {
+    "Item Code": "GUA",
+    "Description": "Chile Guajillo (1 lbs.)"
+  },
+  {
+    "Item Code": "CHI",
+    "Description": "Chile Chipotle (1 lbs.)"
+  },
+  {
+    "Item Code": "PUYA",
+    "Description": "Chile Puya (1 lbs.)"
+  },
+  {
+    "Item Code": "MOR",
+    "Description": "Chile Morita (1 lbs.)"
+  },
+  {
+    "Item Code": "HAB",
+    "Description": "Chile Habanero (1 lbs.)"
+  },
+  {
+    "Item Code": "MUL",
+    "Description": "Chile Mulato (1 lbs.)"
+  },
+  {
+    "Item Code": "NU",
+    "Description": "Chile Nuevo Mexico (1 lbs.)"
+  },
+  {
+    "Item Code": "CAY",
+    "Description": "Chile Cayenne Molido (1 lbs.)"
+  },
+  {
+    "Item Code": "PAP",
+    "Description": "Chile Paprika Molido (1 lbs.)"
+  },
+  {
+    "Item Code": "CALI",
+    "Description": "Chile California Molido (1 lbs.)"
+  },
+  {
+    "Item Code": "SPICE",
+    "Description": "Chile Pasilla (1 lbs.)"
+  },
+  {
+    "Item Code": "SPICE",
+    "Description": "Chile Costeno (1 lbs.)"
+  },
+  {
+    "Item Code": "PEPR",
+    "Description": "Pimienta Negra Molida (1 lbs.)"
+  },
+  {
+    "Item Code": "WPEPR",
+    "Description": "Pimienta Blanca Molida (1 lbs.)"
+  },
+  {
+    "Item Code": "AJO",
+    "Description": "Ajo Granulado (1 lbs.)"
+  },
+  {
+    "Item Code": "ONI",
+    "Description": "Cebolla Granulada (1 lbs.)"
+  },
+  {
+    "Item Code": "OREG",
+    "Description": "Oregano Entero (1 lbs.)"
+  },
+  {
+    "Item Code": "CHOR",
+    "Description": "Pimienton Chorizero (1 lbs.)"
+  },
+  {
+    "Item Code": "RED",
+    "Description": "Hojuelas de Chile (1 lbs.)"
+  },
+  {
+    "Item Code": "TAM",
+    "Description": "Tamarindo (2 lbs.)"
+  },
+  {
+    "Item Code": "JAM",
+    "Description": "Jamaica (1 lbs.)"
+  },
+  {
+    "Item Code": "SEM",
+    "Description": "Semilla Pipionera (1 lbs.)"
+  },
+  {
+    "Item Code": "PEP",
+    "Description": "Pepita Verde (1 lbs.)"
+  },
+  {
+    "Item Code": "SESA",
+    "Description": "Ajonjoli (1 lbs.)"
+  },
+  {
+    "Item Code": "ALMD",
+    "Description": "Almendra (1 lbs.)"
+  },
+  {
+    "Item Code": "NUEZ",
+    "Description": "Nuez Mitad (1 lbs.)"
+  },
+  {
+    "Item Code": "SRMP",
+    "Description": "Camaron Molido (1 lbs.)"
+  },
+  {
+    "Item Code": "UVA",
+    "Description": "Uva Pasa (1 lbs.)"
+  },
+  {
+    "Item Code": "MAIZ",
+    "Description": "Maiz Blanco (1 lbs.)"
+  },
+  {
+    "Item Code": "SEM",
+    "Description": "Semilla Blanca (1 lbs.)"
+  },
+  {
+    "Item Code": "TAJ",
+    "Description": "Chile y Limon Tajin (1 lbs.)"
+  },
+  {
+    "Item Code": "LAU",
+    "Description": "Hojas de Laurel (1/2 lbs.)"
+  },
+  {
+    "Item Code": "SQ",
+    "Description": "Pasta Cuadros (1 lbs.)"
+  },
+  {
+    "Item Code": "WHE",
+    "Description": "Psasta Rueda (1 lbs.)"
+  },
+  {
+    "Item Code": "PEPRC",
+    "Description": "Pimienta Negra Entera (1 lbs.)"
+  },
+  {
+    "Item Code": "BEAN",
+    "Description": "Frijol Negro (1 lbs.)"
+  },
+  {
+    "Item Code": "MEJO",
+    "Description": "Mejorana (1 lbs.)"
+  },
+  {
+    "Item Code": "PSAL",
+    "Description": "Cacahuate con Sal y Limon (1 lbs.)"
+  },
+  {
+    "Item Code": "PARS",
+    "Description": "Perejil (1 lbs.)"
+  },
+  {
+    "Item Code": "GSAL",
+    "Description": "Sal de Ajo (1 lbs.)"
+  },
+  {
+    "Item Code": "PIQ",
+    "Description": "Chile Piquin 2oz (1 lbs.)"
+  },
+  {
+    "Item Code": "CLOV",
+    "Description": "Clavo (1 lbs.)"
+  },
+  {
+    "Item Code": "PCHI",
+    "Description": "Cacahuate con Chile (1 lbs.)"
+  },
+  {
+    "Item Code": "PHAB",
+    "Description": "Cacahuate Habanero (1 lbs.)"
+  },
+  {
+    "Item Code": "CINN",
+    "Description": "Canela Molida (1 lbs.)"
+  },
+  {
+    "Item Code": "FISH",
+    "Description": "Charal Grande (1 lbs.)"
+  },
+  {
+    "Item Code": "CSTIK",
+    "Description": "Canela Entera 5\" Whole (1 lbs.)"
+  },
+  {
+    "Item Code": "PRUN",
+    "Description": "Ciruela Pasa (1 lbs.)"
+  },
+  {
+    "Item Code": "COCO",
+    "Description": "Coco Rayado (1 lbs.)"
+  },
+  {
+    "Item Code": "WCMN",
+    "Description": "Comino Entero (1 lbs.)"
+  },
+  {
+    "Item Code": "CUMIN",
+    "Description": "Comino Molido (1 lbs.)"
+  },
+  {
+    "Item Code": "GARB",
+    "Description": "Garbanzo con Chile (1 lbs.)"
+  },
+  {
+    "Item Code": "SPRK",
+    "Description": "Gragea (1 lbs.)"
+  },
+  {
+    "Item Code": "HABA",
+    "Description": "Habas (1 lbs.)"
+  },
+  {
+    "Item Code": "HCHI",
+    "Description": "Haba con Chile y Limon (1 lbs.)"
+  },
+  {
+    "Item Code": "LENT",
+    "Description": "Lenteja (1 lbs.)"
+  },
+  {
+    "Item Code": "MANG",
+    "Description": "Mango con Chamoy (1 lbs.)"
+  },
+  {
+    "Item Code": "GRAN",
+    "Description": "Nuez Granillo (1 lbs.)"
+  },
+  {
+    "Item Code": "STAR",
+    "Description": "Anis Estrella (1 lbs.)"
+  }
+]
