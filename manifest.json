@@ -1,7 +1,7 @@
 {
-  "Corn": "Corn.json",
-  "Maseca": "Maseca.json",
-  "Flour": "Flour.json",
-  "Premade Ingredients": "Premade Ingredients.json",
-  "Spices": "Spices.json"
+  "Corn": "https://raw.githubusercontent.com/GTFTestHosting/OnlineOrderObjectArray/refs/heads/main/Corn.json",
+  "Maseca": "https://raw.githubusercontent.com/GTFTestHosting/OnlineOrderObjectArray/refs/heads/main/Maseca.json",
+  "Flour": "https://raw.githubusercontent.com/GTFTestHosting/OnlineOrderObjectArray/refs/heads/main/Flour.json",
+  "Premade Ingredients": "https://raw.githubusercontent.com/GTFTestHosting/OnlineOrderObjectArray/refs/heads/main/Premade%20Ingredients.json",
+  "Spices": "https://raw.githubusercontent.com/GTFTestHosting/OnlineOrderObjectArray/refs/heads/main/Spices.json"
 }
